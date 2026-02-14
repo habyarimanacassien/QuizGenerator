@@ -1,0 +1,16 @@
+{
+  "name": "quiz-generator",
+  "version": "1.0.0",
+  "description": "R Programming Quiz Generator - TypeScript Console Application",
+  "main": "QuizGenerator.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node QuizGenerator.js",
+    "dev": "npx ts-node QuizGenerator.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2"
+  }
+}
